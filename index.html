@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RF-PRO ARENA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                dark: 'var(--theme-bg)',      // Dynamic Background
+                primary: 'var(--theme-primary)',   // Dynamic Accent
+                accent: '#ffffff',    
+                danger: '#ef4444',
+                success: '#22c55e',
+                surface: 'var(--theme-surface)',   // Dynamic Surface
+                surfaceHighlight: 'var(--theme-surface-highlight)', // Dynamic Highlight
+                border: 'var(--theme-border)', // Dynamic Border
+                text: 'var(--theme-text-main)', // Dynamic Text Main
+                textMuted: 'var(--theme-text-muted)' // Dynamic Text Secondary
+              }
+            }
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.1/",
+    "react": "https://aistudiocdn.com/react@^19.2.1",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.555.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/",
+    "jszip": "https://aistudiocdn.com/jszip@3.10.1",
+    "html2canvas": "https://aistudiocdn.com/html2canvas@1.4.1"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
